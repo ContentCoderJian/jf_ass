@@ -8,5 +8,6 @@
   { "versionCode": 33, "versionName": "3.4.0", "force": false, "changelog": "1. 优化播放屏显展示效果，与弹幕自动避让不再重叠\n2. 修复全屏锁定退出重进状态显示不对" },
   { "versionCode": 34, "versionName": "3.4.1", "force": false, "changelog": "1. 修复屏显显示不全\n2. 修复弹幕依旧重叠显示问题" },
   { "versionCode": 35, "versionName": "3.4.2", "force": false, "changelog": "1. 直播源过期自动更新\n2. 弹幕体验优化，滚动更流畅\n3. 新增推送安装 APK 支持\n4. 优化用户交互体验" },
-  { "versionCode": 36, "versionName": "3.4.3", "force": false, "changelog": "1. 优化弹幕起播时滚动卡顿\n2. 修复若干已知问题\n3. 优化用户交互体验" }
+  { "versionCode": 36, "versionName": "3.4.3", "force": false, "changelog": "1. 优化弹幕起播时滚动卡顿\n2. 修复若干已知问题\n3. 优化用户交互体验" },
+  { "versionCode": 37, "versionName": "3.4.4", "force": false, "changelog": "1. 更新内置点播源，提升资源覆盖度\n2. 优化用户交互体验" }
 ]

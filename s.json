@@ -10,5 +10,6 @@
   { "versionCode": 35, "versionName": "3.4.2", "force": false, "changelog": "1. 直播源过期自动更新\n2. 弹幕体验优化，滚动更流畅\n3. 新增推送安装 APK 支持\n4. 优化用户交互体验" },
   { "versionCode": 36, "versionName": "3.4.3", "force": false, "changelog": "1. 优化弹幕起播时滚动卡顿\n2. 修复若干已知问题\n3. 优化用户交互体验" },
   { "versionCode": 37, "versionName": "3.4.4", "force": false, "changelog": "1. 更新内置点播源，提升资源覆盖度\n2. 优化用户交互体验" },
-  { "versionCode": 38, "versionName": "3.4.5", "force": false, "changelog": "1. 主页添加换源按钮，换源更简单\n2. 直播电视遥控支持跨组切台\n3. 降低弹幕滚动速度\n4. 优化用户交互体验" }
+  { "versionCode": 38, "versionName": "3.4.5", "force": false, "changelog": "1. 主页添加换源按钮，换源更简单\n2. 直播电视遥控支持跨组切台\n3. 降低弹幕滚动速度\n4. 优化用户交互体验" },
+  { "versionCode": 39, "versionName": "3.5.0", "force": false, "changelog": "全新UI效果设计，优化用户交互体验" }
 ]
